@@ -228,4 +228,41 @@ img {
     .slidedown {
         width: 40%;
     }
+/* Improved text contrast and accessibility */
+
+.intro {
+    background-color: rgba(10, 25, 45, 0.85);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.name strong {
+    background-color: transparent;
+}
+
+.description {
+    background-color: rgba(10, 25, 45, 0.85);
+    border-radius: 15px;
+    padding: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.section-header h1 {
+    background-color: rgba(10, 25, 45, 0.85);
+    display: inline-block;
+    padding: 6px 20px;
+    border-radius: 10px;
+}
+
+.external-link {
+    background-color: rgba(10, 25, 45, 0.90);
+}
+
+.external-link:hover {
+    background-color: rgba(30, 65, 105, 0.95);
+}
+
+.button.highlight {
+    background-color: #a84316;
 }
